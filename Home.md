@@ -12,7 +12,9 @@ JuniPAW is a Digital Audio Workstation (DAW) inspired drum machine web applicati
 
 ## Technologies and Technical Challenges
   - [ ] **jQuery**
+  - [ ] **Howler.js**
   - [ ] **Web Audio API**
+  - [ ] **Tone.js**
   - [ ] **Session Storage**: save or load current beat
 
 ### Challenges:
